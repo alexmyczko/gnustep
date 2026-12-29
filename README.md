@@ -12,6 +12,11 @@ ScanStep needs libtesseract-dev libsane-dev unpaper to build.
 - [ ] Maps.app based on OpenStreetMaps
 - [ ] Move FNT.app into fnt
 - [ ] ModPlugPlay.app: youtube-dl, randomchipsong, dab/radio using rtlsdr, dettato mode
+- [ ] GNUstep System Preferences improvements
+- [ ]    Themes: is so empty, add one that is overpriced, and an elegant one.
+- [ ]    Internet: register a default
+- [ ]    Fonts: setup the entry with `defaults`
+- [ ]    Date & Time: read what is the default of Debian
 - [ ] A Complete Suite of Productivity Applications for GNUstep. (Word/Pages, Excel/Numbers, PowerPoint/Keynote (see Concurrence 2))
 - [ ] Update GNUSTEP live CD (http://aiei.ch/gnustep/)
 
