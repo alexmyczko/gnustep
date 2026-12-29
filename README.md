@@ -10,7 +10,7 @@ ScanStep needs libtesseract-dev libsane-dev unpaper to build.
 - [ ] Add GNUstep Services (Debian filters package)
 - [ ] Improve Terminal.app
 - [ ] Maps.app based on OpenStreetMaps
-- [ ] Move FNT.app into fnt
+- [x] Move FNT.app into fnt
 - [ ] ModPlugPlay.app: youtube-dl, randomchipsong, dab/radio using rtlsdr, dettato mode
 - [ ] GNUstep System Preferences improvements
 - [ ]    Themes: is so empty, add one that is overpriced, and an elegant one.
