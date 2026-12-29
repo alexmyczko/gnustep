@@ -1,0 +1,19 @@
+// Record shapes with ports: a hash table with chaining.
+digraph hash {
+  rankdir=LR; nodesep=0.05;
+  node [shape=record, width=0.1, height=0.1, fontname="Courier"];
+
+  table [label="<f0> |<f1> |<f2> |<f3> |<f4> |<f5> |<f6> ", height=2.5];
+  node [width=1.5];
+  n1 [label="{<n> alpha | 515 |<p> }"];
+  n2 [label="{<n> beta  | 381 |<p> }"];
+  n3 [label="{<n> gamma | 774 |<p> }"];
+  n4 [label="{<n> delta | 999 |<p> }"];
+  n5 [label="{<n> eps   | 112 |<p> }"];
+
+  table:f0 -> n1:n;
+  table:f1 -> n2:n;
+  table:f4 -> n3:n;
+  n2:p -> n4:n;
+  table:f6 -> n5:n;
+}

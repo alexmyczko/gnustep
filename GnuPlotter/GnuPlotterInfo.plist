@@ -1,0 +1,28 @@
+{
+  ApplicationName = "GnuPlotter";
+  ApplicationDescription = "A graphical front-end for gnuplot";
+  ApplicationRelease = "1.0";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  NSIcon = "GnuPlotter.tiff";
+  NSTypes = (
+    {
+      NSName = "gpproj";
+      NSHumanReadableName = "GnuPlotter document";
+      NSUnixExtensions = ("gpproj");
+      NSRole = Editor;
+      NSIcon = "GnuPlotter.tiff";
+    },
+    {
+      NSName = "gp";
+      NSHumanReadableName = "gnuplot script";
+      NSUnixExtensions = ("gp", "plt", "gnuplot", "gpi", "gnu");
+      NSRole = Editor;
+    },
+    {
+      NSName = "data";
+      NSHumanReadableName = "Data file";
+      NSUnixExtensions = ("dat", "csv", "tsv");
+      NSRole = Viewer;
+    }
+  );
+}

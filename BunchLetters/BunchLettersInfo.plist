@@ -1,0 +1,90 @@
+{
+  ApplicationName = "BunchLetters";
+  ApplicationDescription = "A page-oriented word processor in the spirit of OpenWrite";
+  ApplicationRelease = "1.0";
+  FullVersionID = "1.0";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  Copyright = "Free software";
+  NSIcon = "BunchLetters.tiff";
+  NSMainNibFile = "";
+  NSTypes = (
+    {
+      NSName = "RTFD";
+      NSHumanReadableName = "Rich Text with Graphics";
+      NSUnixExtensions = ( "rtfd" );
+      NSRole = "Editor";
+      NSDocumentClass = "BLDocument";
+      NSIcon = "BunchLettersDoc.tiff";
+    },
+    {
+      NSName = "RTF";
+      NSHumanReadableName = "Rich Text Format";
+      NSUnixExtensions = ( "rtf" );
+      NSRole = "Editor";
+      NSDocumentClass = "BLDocument";
+      NSIcon = "BunchLettersDoc.tiff";
+    },
+    {
+      NSName = "Text";
+      NSHumanReadableName = "Plain Text";
+      NSUnixExtensions = ( "txt", "text" );
+      NSRole = "Editor";
+      NSDocumentClass = "BLDocument";
+    },
+    {
+      NSName = "Markdown";
+      NSHumanReadableName = "Markdown";
+      NSUnixExtensions = ( "md", "markdown", "mdown", "mkd" );
+      NSRole = "Editor";
+      NSDocumentClass = "BLDocument";
+      NSIcon = "BunchLettersDoc.tiff";
+    },
+    {
+      NSName = "ODT";
+      NSHumanReadableName = "OpenDocument Text (LibreOffice/OpenOffice)";
+      NSUnixExtensions = ( "odt" );
+      NSRole = "Editor";
+      NSDocumentClass = "BLDocument";
+      NSIcon = "BunchLettersDoc.tiff";
+    },
+    {
+      NSName = "DOCX";
+      NSHumanReadableName = "Microsoft Word (.docx)";
+      NSUnixExtensions = ( "docx" );
+      NSRole = "Editor";
+      NSDocumentClass = "BLDocument";
+      NSIcon = "BunchLettersDoc.tiff";
+    },
+    {
+      NSName = "DOC";
+      NSHumanReadableName = "Microsoft Word 97-2003 (.doc)";
+      NSUnixExtensions = ( "doc" );
+      NSRole = "Editor";
+      NSDocumentClass = "BLDocument";
+      NSIcon = "BunchLettersDoc.tiff";
+    },
+    {
+      NSName = "ASCII";
+      NSHumanReadableName = "ASCII Text";
+      NSUnixExtensions = ( "txt", "asc" );
+      NSRole = "Editor";
+      NSDocumentClass = "BLDocument";
+    },
+    {
+      NSName = "SXW";
+      NSHumanReadableName = "OpenOffice.org 1.x Writer";
+      NSUnixExtensions = ( "sxw" );
+      NSRole = "Viewer";
+      NSDocumentClass = "BLDocument";
+      NSIcon = "BunchLettersDoc.tiff";
+    },
+    {
+      NSName = "WordPerfect";
+      NSHumanReadableName = "WordPerfect";
+      NSUnixExtensions = ( "wpd" );
+      NSRole = "Viewer";
+      NSDocumentClass = "BLDocument";
+      NSIcon = "BunchLettersDoc.tiff";
+    }
+  );
+}

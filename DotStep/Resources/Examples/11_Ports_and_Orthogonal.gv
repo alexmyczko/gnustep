@@ -1,0 +1,11 @@
+// Compass ports, orthogonal splines and xlabels.
+digraph G {
+  splines=ortho; nodesep=0.8; rankdir=LR;
+  node [shape=box, fontname="Helvetica", style=filled, fillcolor="#e8f6ef", width=1.2];
+  in1; in2; proc [height=1.5]; out;
+  in1 -> proc:nw;
+  in2 -> proc:sw;
+  proc:e -> out:w [xlabel="result"];
+  proc:s -> log:n;
+  log [shape=cylinder, fillcolor="#f0f0f0", xlabel="persist"];
+}

@@ -1,0 +1,13 @@
+#!/usr/bin/make -f
+
+MAKEVARS = PREFIX=/usr WITH_GNUSTEP=yes \
+	GNUSTEP_COLORS_DIR=/usr/share/GNUstep/Colors
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	dh_auto_build -- $(MAKEVARS)
+
+override_dh_auto_install:
+	dh_auto_install -- $(MAKEVARS)

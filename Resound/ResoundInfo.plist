@@ -1,0 +1,30 @@
+{
+  ApplicationName = "Resound";
+  ApplicationDescription = "A Modular Sound Editor";
+  ApplicationRelease = "2.5";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  NSIcon = "Resound.tiff";
+  NSTypes = (
+    {
+      NSName = "snd";
+      NSHumanReadableName = "NeXT/Sun Sound";
+      NSUnixExtensions = ("snd", "au");
+      NSRole = Editor;
+      NSIcon = "Resound.tiff";
+    },
+    {
+      NSName = "wav";
+      NSHumanReadableName = "WAVE Sound";
+      NSUnixExtensions = ("wav");
+      NSRole = Editor;
+      NSIcon = "Resound.tiff";
+    },
+    {
+      NSName = "aiff";
+      NSHumanReadableName = "AIFF Sound";
+      NSUnixExtensions = ("aif", "aiff", "aifc");
+      NSRole = Editor;
+      NSIcon = "Resound.tiff";
+    }
+  );
+}

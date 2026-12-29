@@ -1,0 +1,42 @@
+{
+  ApplicationName = "Painter";
+  ApplicationDescription = "Pixel art and raster paint program in the spirit of GrafX2 and GIMP";
+  ApplicationRelease = "1.0";
+  FullVersionID = "1.0";
+  Authors = ("Painter contributors");
+  Copyright = "Free software";
+  NSIcon = "Painter.tiff";
+  NSMainNibFile = "";
+  NSTypes = (
+    { NSName = "Painter"; NSHumanReadableName = "Painter Image (layers)";
+      NSUnixExtensions = ( "painter" ); NSRole = "Editor";
+      NSDocumentClass = "PTDocument"; NSIcon = "PainterDoc.tiff"; },
+    { NSName = "PNG"; NSHumanReadableName = "PNG Image";
+      NSUnixExtensions = ( "png" ); NSRole = "Editor";
+      NSDocumentClass = "PTDocument"; NSIcon = "PainterDoc.tiff"; },
+    { NSName = "GIF"; NSHumanReadableName = "GIF Image";
+      NSUnixExtensions = ( "gif" ); NSRole = "Editor";
+      NSDocumentClass = "PTDocument"; NSIcon = "PainterDoc.tiff"; },
+    { NSName = "PCX"; NSHumanReadableName = "PCX Image";
+      NSUnixExtensions = ( "pcx" ); NSRole = "Editor";
+      NSDocumentClass = "PTDocument"; NSIcon = "PainterDoc.tiff"; },
+    { NSName = "BMP"; NSHumanReadableName = "Windows Bitmap";
+      NSUnixExtensions = ( "bmp" ); NSRole = "Editor";
+      NSDocumentClass = "PTDocument"; NSIcon = "PainterDoc.tiff"; },
+    { NSName = "WebP"; NSHumanReadableName = "WebP Image (lossless)";
+      NSUnixExtensions = ( "webp" ); NSRole = "Editor";
+      NSDocumentClass = "PTDocument"; NSIcon = "PainterDoc.tiff"; },
+    { NSName = "HEIC"; NSHumanReadableName = "HEIF Image (HEVC)";
+      NSUnixExtensions = ( "heic", "heif" ); NSRole = "Editor";
+      NSDocumentClass = "PTDocument"; NSIcon = "PainterDoc.tiff"; },
+    { NSName = "AVIF"; NSHumanReadableName = "AVIF Image (AV1)";
+      NSUnixExtensions = ( "avif" ); NSRole = "Editor";
+      NSDocumentClass = "PTDocument"; NSIcon = "PainterDoc.tiff"; },
+    { NSName = "TIFF"; NSHumanReadableName = "TIFF Image";
+      NSUnixExtensions = ( "tiff", "tif" ); NSRole = "Editor";
+      NSDocumentClass = "PTDocument"; NSIcon = "PainterDoc.tiff"; },
+    { NSName = "JPEG"; NSHumanReadableName = "JPEG Image";
+      NSUnixExtensions = ( "jpg", "jpeg" ); NSRole = "Editor";
+      NSDocumentClass = "PTDocument"; NSIcon = "PainterDoc.tiff"; }
+  );
+}

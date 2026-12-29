@@ -1,0 +1,6 @@
+{
+  ApplicationName = "Tentacle";
+  ApplicationDescription = "A hypertext browser/editor for GNUstep";
+  ApplicationRelease = "0.1";
+  Authors = ("Alex Myczko <tar@debian.org>");
+}

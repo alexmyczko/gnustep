@@ -1,0 +1,43 @@
+Source: gnustep-steptone
+Section: graphics
+Priority: optional
+Maintainer: Alex Myczko <alex.myczko@external.roche.com>
+Build-Depends: debhelper-compat (= 13),
+               gnustep-make,
+               libgnustep-gui-dev,
+               python3:any
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+
+Package: steptone-colors
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends}
+Suggests: gnustep-steptone
+Description: Steptone open colour standard - 2000 named colours
+ Steptone is an open, public-domain named colour standard: 2000 colours,
+ each with a stable four-digit code and a descriptive name (for example
+ "STEPTONE 2565 Bright Cerulean"). It offers a free alternative to
+ proprietary colour systems.
+ .
+ The palette is built in the perceptual OKLCH space: 36 hue families with
+ 9 lightness and 6 chroma steps, plus 40 neutral greys and a heritage
+ series (Debian Pink, Ubuntu Orange, ...).
+ .
+ This package has the palette in GIMP/Inkscape/Krita (.gpl),
+ LibreOffice (.soc), CSS, JSON, CSV and rgb.txt formats. It registers
+ the .gpl palette with Inkscape, GIMP and Krita.
+
+Package: gnustep-steptone
+Section: gnustep
+Architecture: all
+Multi-Arch: foreign
+Depends: ${misc:Depends}, gnustep-common
+Enhances: gnustep-gui-runtime
+Description: Steptone open colour standard - GNUstep colour list
+ Steptone is an open, public-domain named colour standard: 2000 colours,
+ each with a stable four-digit code and a descriptive name.
+ .
+ This package installs the system-wide GNUstep colour list "Steptone".
+ It appears in the List picker of the standard Colour panel in every
+ GNUstep application.

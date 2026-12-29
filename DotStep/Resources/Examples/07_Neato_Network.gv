@@ -1,0 +1,17 @@
+// Spring model layout (neato). In neato/fdp you can DRAG nodes in the
+// graph view to pin them (DotStep writes pos="x,y!" into the source).
+graph network {
+  layout=neato; overlap=false; splines=true;
+  node [shape=circle, style=filled, fillcolor="#cfe3ff", fontname="Helvetica", width=0.4, fixedsize=true];
+  edge [color="#556677"];
+
+  core [fillcolor="#ff9966", width=0.7];
+  core -- {r1 r2 r3 r4};
+  r1 -- {a1 a2 a3};
+  r2 -- {b1 b2};
+  r3 -- {c1 c2 c3 c4};
+  r4 -- {d1 d2};
+  a1 -- b1 [style=dashed, len=2];
+  c4 -- d2 [style=dashed, len=2];
+  r1 -- r2 -- r3 -- r4 -- r1 [penwidth=2, color="#ff6633"];
+}

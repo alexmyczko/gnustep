@@ -1,0 +1,11 @@
+{
+  ApplicationName = "FileSystemTools";
+  ApplicationDescription = "Graphical front-end for in-place file system conversion: ntfs2btrfs, btrfs-convert and fstransform.";
+  ApplicationRelease = "1.0";
+  FullVersionID = "1.0";
+  NSIcon = "FileSystemTools.tiff";
+  NSPrincipalClass = "NSApplication";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  Copyright = "Copyright (C) 2026";
+  CopyrightDescription = "Released under the GNU GPL v2 or later";
+}

@@ -1,0 +1,20 @@
+{
+  ApplicationName = "GMTMap";
+  ApplicationDescription = "Graphical front-end for the Generic Mapping Tools (GMT 6): design maps with inspectors, preview them live and export PDF, PNG, EPS or the generated shell script.";
+  ApplicationRelease = "1.0";
+  FullVersionID = "1.0";
+  NSIcon = "GMTMap.tiff";
+  NSPrincipalClass = "NSApplication";
+  NSTypes = (
+    {
+      NSName = "GMTMapDocument";
+      NSHumanReadableName = "GMTMap map settings";
+      NSUnixExtensions = ("gmtmap");
+      NSIcon = "GMTMap.tiff";
+      NSRole = "Editor";
+    }
+  );
+  Authors = ("Alex Myczko <tar@debian.org>");
+  Copyright = "Copyright (C) 2026";
+  CopyrightDescription = "Released under the GNU GPL v2 or later";
+}

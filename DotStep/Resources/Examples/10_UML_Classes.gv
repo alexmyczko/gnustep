@@ -1,0 +1,16 @@
+// UML-style class diagram using records and arrowheads.
+digraph UML {
+  fontname="Helvetica"; rankdir=BT;
+  node [shape=record, fontname="Helvetica", fontsize=10, style=filled, fillcolor="#fffbe6"];
+  edge [fontname="Helvetica", fontsize=9];
+
+  Animal [label="{Animal|+ name : string\l+ age : int\l|+ die() : void\l}"];
+  Dog    [label="{Dog|+ breed : string\l|+ bark() : void\l}"];
+  Cat    [label="{Cat||+ meow() : void\l}"];
+  Owner  [label="{Owner|+ pets : list\l|}"];
+
+  Dog -> Animal [arrowhead=empty];
+  Cat -> Animal [arrowhead=empty];
+  Owner -> Animal [arrowhead=odiamond, dir=back, arrowtail=odiamond, arrowhead=vee,
+                   headlabel="0..*", taillabel="1", constraint=false];
+}

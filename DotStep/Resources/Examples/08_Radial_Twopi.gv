@@ -1,0 +1,14 @@
+// Radial layout with twopi; root is the centre.
+digraph radial {
+  layout=twopi; root=Root; ranksep=1.2; overlap=false;
+  node [style=filled, fontname="Helvetica", fontsize=10];
+  Root [shape=doublecircle, fillcolor=gold];
+  node [fillcolor="#e0f0e0", shape=ellipse];
+  Root -> {A B C D E};
+  A -> {A1 A2 A3};
+  B -> {B1 B2};
+  C -> {C1 C2 C3 C4};
+  D -> {D1};
+  E -> {E1 E2 E3};
+  C2 -> {C21 C22};
+}

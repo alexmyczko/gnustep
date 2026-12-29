@@ -1,0 +1,11 @@
+{
+  ApplicationName = "OpenBabel";
+  ApplicationDescription = "Graphical front-end for obabel(1): convert, filter and depict chemical structure files with Open Babel.";
+  ApplicationRelease = "1.0";
+  FullVersionID = "1.0";
+  NSIcon = "OpenBabel.tiff";
+  NSPrincipalClass = "NSApplication";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  Copyright = "Copyright (C) 2026";
+  CopyrightDescription = "Released under the GNU GPL v2 or later";
+}

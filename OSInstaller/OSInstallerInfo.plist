@@ -1,0 +1,11 @@
+{
+  ApplicationName = "OSInstaller";
+  ApplicationDescription = "Installs Debian with GNUstep and Window Maker onto the hard disk of a UEFI amd64 PC.";
+  ApplicationRelease = "1.0";
+  FullVersionID = "1.0";
+  NSIcon = "OSInstaller.tiff";
+  NSPrincipalClass = "NSApplication";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  Copyright = "Copyright (C) 2026";
+  CopyrightDescription = "Released under the GNU GPL v2 or later";
+}

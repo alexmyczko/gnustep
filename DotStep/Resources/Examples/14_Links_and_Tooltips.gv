@@ -1,0 +1,9 @@
+// Hover over nodes and edges for tooltips; Alt-click opens URLs.
+digraph links {
+  node [shape=box, style="rounded,filled", fillcolor="#eef", fontname="Helvetica"];
+  graphviz [label="Graphviz", URL="https://graphviz.org", tooltip="The Graphviz home page"];
+  gnustep  [label="GNUstep",  URL="https://gnustep.github.io", tooltip="The GNUstep project"];
+  dotstep  [label="DotStep", tooltip="This application", fillcolor=gold];
+  graphviz -> dotstep [label="layout", tooltip="dot, neato, fdp, ..."];
+  gnustep  -> dotstep [label="UI", tooltip="AppKit"];
+}

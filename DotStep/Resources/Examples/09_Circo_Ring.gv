@@ -1,0 +1,8 @@
+// Circular layout with circo.
+graph ring {
+  layout=circo;
+  node [shape=box, style="rounded,filled", fillcolor="#fde2e4", fontname="Helvetica"];
+  n1 -- n2 -- n3 -- n4 -- n5 -- n6 -- n7 -- n8 -- n1;
+  n1 -- hub1; n1 -- hub2; n5 -- hub3;
+  hub1 -- hub2 -- hub3 -- hub1;
+}

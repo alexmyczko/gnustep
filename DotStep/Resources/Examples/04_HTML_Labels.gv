@@ -1,0 +1,26 @@
+// HTML-like labels: tables, fonts, ports, colours.
+digraph structs {
+  node [shape=plain, fontname="Helvetica"];
+  rankdir=LR;
+
+  user [label=<
+    <table border="0" cellborder="1" cellspacing="0" cellpadding="6">
+      <tr><td bgcolor="#336699" colspan="2"><font color="white"><b>User</b></font></td></tr>
+      <tr><td align="left">id</td><td port="id" align="left"><i>int</i></td></tr>
+      <tr><td align="left">name</td><td align="left"><i>text</i></td></tr>
+      <tr><td align="left">group</td><td port="grp" align="left"><i>int</i></td></tr>
+    </table>>];
+
+  group [label=<
+    <table border="0" cellborder="1" cellspacing="0" cellpadding="6">
+      <tr><td bgcolor="#993366" colspan="2"><font color="white"><b>Group</b></font></td></tr>
+      <tr><td align="left">id</td><td port="id" align="left"><i>int</i></td></tr>
+      <tr><td align="left">title</td><td align="left"><i>text</i></td></tr>
+    </table>>];
+
+  note [label=<<u>Underlined</u>, <s>struck</s>, H<sub>2</sub>O, x<sup>2</sup>,<br/><b>bold</b> and <i>italic</i> text>,
+        shape=note, style=filled, fillcolor=lightyellow];
+
+  user:grp -> group:id [arrowhead=crow, arrowtail=tee, dir=both];
+  note -> user [style=dotted, arrowhead=none];
+}

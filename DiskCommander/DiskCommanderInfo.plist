@@ -1,0 +1,7 @@
+{
+  ApplicationName = "DiskCommander";
+  ApplicationDescription = "Disk, partition, RAID, LVM and surface-check commander";
+  ApplicationRelease = "1.0";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  NSIcon = "DiskCommander.tiff";
+}

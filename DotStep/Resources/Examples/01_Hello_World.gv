@@ -1,0 +1,4 @@
+// The simplest possible graph. Edit me - the drawing updates live.
+digraph G {
+  Hello -> World;
+}

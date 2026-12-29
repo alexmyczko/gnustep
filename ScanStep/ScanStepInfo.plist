@@ -1,0 +1,15 @@
+{
+  ApplicationName = "ScanStep";
+  ApplicationDescription = "Scanning (SANE), page cleanup (unpaper) and OCR (Tesseract)";
+  ApplicationRelease = "1.0";
+  FullVersionID = "1.0";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  Copyright = "Free software";
+  NSIcon = "ScanStep.tiff";
+  NSMainNibFile = "";
+  NSTypes = (
+    { NSName = "ScanStep"; NSHumanReadableName = "ScanStep Document";
+      NSUnixExtensions = ( "scanstep" ); NSRole = "Editor";
+      NSDocumentClass = "SSDocument"; NSIcon = "ScanStepDoc.tiff"; }
+  );
+}

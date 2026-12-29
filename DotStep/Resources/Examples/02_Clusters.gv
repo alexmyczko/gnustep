@@ -1,0 +1,28 @@
+// Clusters, compound edges (lhead/ltail) and graph labels.
+digraph G {
+  compound=true;
+  label="Process overview"; labelloc=t; fontsize=20; fontname="Helvetica";
+  node [fontname="Helvetica", style=filled, fillcolor=white];
+
+  subgraph cluster_0 {
+    style="filled,rounded"; fillcolor="#eef4ff"; color="#6688cc";
+    label="process #1";
+    a0 -> a1 -> a2 -> a3;
+  }
+  subgraph cluster_1 {
+    style="filled,rounded"; fillcolor="#fff3e6"; color="#cc8844";
+    label="process #2";
+    b0 -> b1 -> b2 -> b3;
+  }
+  start -> a0;
+  start -> b0;
+  a1 -> b3;
+  b2 -> a3;
+  a3 -> a0;
+  a3 -> end;
+  b3 -> end;
+  a2 -> b0 [lhead=cluster_1, ltail=cluster_0, style=dashed, label="compound"];
+
+  start [shape=Mdiamond, fillcolor="#c8f0c8"];
+  end   [shape=Msquare, fillcolor="#f0c8c8"];
+}

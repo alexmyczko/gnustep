@@ -1,0 +1,77 @@
+DotStep - a Graphviz IDE for GNUstep
+====================================
+
+DotStep edits Graphviz DOT files and shows the laid-out graph next to the
+source. The Graphviz programs (dot, neato, gvpr, ...) are run in the
+background; their JSON/xdot output is drawn natively, so the graph is
+vector-sharp at every zoom level and every node, edge and cluster can be
+clicked.
+
+WINDOW
+  Left:    DOT source with syntax highlighting. Lines with errors are
+           shown with a red background.
+  Right:   the rendered graph.
+  Bottom:  messages from Graphviz (errors, warnings, timings).
+  Toolbar: layout engine, render mode, Render button, Live toggle, zoom,
+           extra command-line arguments (e.g. -Gsplines=ortho -Nshape=box),
+           and a node finder.
+
+RENDER MODES
+  Vector  - native drawing of all xdot operations: shapes, splines,
+            gradients (linear/radial), styles, pen widths, fonts, HTML
+            label font changes, images.
+  Bitmap  - Graphviz' own cairo PNG renderer (pixel-exact output).
+            Selection and hit-testing still work.
+
+LAYOUT ENGINES
+  dot, neato, fdp, sfdp, twopi, circo, osage, patchwork, nop, nop2 (the
+  list is read from your Graphviz installation). A "layout" attribute in
+  the graph overrides the selection.
+
+MOUSE IN THE GRAPH
+  Click              select a node, edge or cluster (shows it in the Inspector)
+  Double-click       go to the object's definition in the source
+  Double-click empty add a new node
+  Shift-drag         from one node to another: add an edge
+  Drag a node        in neato/fdp/nop: move and pin it (writes pos="x,y!")
+  Drag background    pan
+  Alt-click          open the object's URL / href
+  Right/Ctrl-click   context menu: shape, style, colours, arrowheads, label,
+                     delete, rank direction, splines ...
+  Ctrl-wheel         zoom
+  Delete/Backspace   delete the selected object (via gvpr)
+  + / -              zoom, Esc clears the selection
+  Hover              shows tooltip / URL attributes
+
+KEYBOARD (Command = Alt on most GNUstep setups)
+  Cmd-R render now        Cmd-E export        Cmd-Shift-C copy image
+  Cmd-J go to source      Cmd-Shift-J show the node under the cursor in the graph
+  Cmd-L go to line        Cmd-I reindent      Cmd-K insert colour
+  Cmd-T attribute reference   Cmd-Shift-I inspector
+  Cmd-= / Cmd-_ zoom      Cmd-0 fit           Cmd-1 actual size
+
+INSPECTOR
+  Lists every cluster, node and edge of the current graph. Select one to
+  see all its attributes (including layout output such as pos, width, bb).
+  Double-click a value to edit it, or choose any attribute from the combo
+  box (with allowed values) and press Set. DotStep edits the DOT source
+  for you; every change can be undone.
+
+GALLERIES
+  Node shapes, arrowheads, styles and X11 colours, rendered by your
+  Graphviz. Click an item to insert it (e.g. shape=cylinder) at the cursor.
+
+TOOLS
+  tred (transitive reduction), unflatten, acyclic, nop (pretty print),
+  canonical form, ccomps / sccmap / bcomps (open as a new document),
+  gvpack, gc statistics, and arbitrary gvpr programs.
+
+EXPORT
+  Document > Export writes any output format supported by your Graphviz
+  (png, svg, pdf, ps, eps, jpg, gif, webp, json, xdot, plain, canon,
+  cmapx, imap, vrml, fig, pic, pov, tk, vdx, ...). Copy Image and Copy
+  SVG put the graph on the pasteboard.
+
+FILES
+  .gv and .dot files. A file changed by another program is reloaded
+  automatically (you are asked first if you have unsaved edits).

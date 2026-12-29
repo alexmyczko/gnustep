@@ -1,0 +1,17 @@
+{
+  ApplicationName = "DotStep";
+  ApplicationDescription = "A Graphviz IDE for GNUstep";
+  ApplicationRelease = "1.0";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  NSIcon = "DotStep.tiff";
+  NSTypes = (
+    {
+      NSName = "gv";
+      NSHumanReadableName = "Graphviz DOT Graph";
+      NSUnixExtensions = ("gv", "dot", "DOT", "GV");
+      NSRole = Editor;
+      NSDocumentClass = GVDocument;
+      NSIcon = "DotStep.tiff";
+    }
+  );
+}

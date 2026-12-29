@@ -1,0 +1,15 @@
+// Force-directed layout (fdp) supports clusters and cluster-to-cluster edges.
+graph G {
+  layout=fdp;
+  node [style=filled, fillcolor=white, fontname="Helvetica"];
+  e;
+  subgraph clusterA {
+    style=filled; fillcolor="#e6f0ff"; label="A";
+    a -- b;
+    subgraph clusterC { fillcolor="#cddcff"; label="C"; C -- D; }
+  }
+  subgraph clusterB { style=filled; fillcolor="#fff0e0"; label="B"; d -- f; }
+  d -- D;
+  e -- clusterB;
+  clusterC -- clusterB;
+}

@@ -1,0 +1,7 @@
+// A wide, flat graph: try Tools > Unflatten, then Tools > Transitive Reduction.
+digraph wide {
+  node [shape=box, fontname="Helvetica", fontsize=10];
+  root -> {a b c d e f g h i j k l m n o p};
+  a -> b; b -> c; a -> c;   // a->c is redundant: tred removes it
+  p -> {q r s t u v w};
+}

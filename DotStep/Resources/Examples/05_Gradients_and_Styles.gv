@@ -1,0 +1,28 @@
+// Gradient fills, striped and wedged nodes, pen widths and styles.
+digraph G {
+  bgcolor="white:lightsteelblue"; gradientangle=90;
+  fontname="Helvetica"; label="Gradients & Styles"; labelloc=t;
+  node [fontname="Helvetica", style=filled];
+
+  linear  [fillcolor="yellow:red", gradientangle=270];
+  radial  [style=radial, fillcolor="white:blue"];
+  striped [shape=box, style=striped, fillcolor="red:green:blue:orange"];
+  wedged  [shape=circle, style=wedged, fillcolor="red;0.3:green;0.3:blue", label=""];
+  rounded [shape=box, style="rounded,filled,bold", fillcolor="#ddeeff", color="#3366aa", penwidth=3];
+  diag    [shape=box, style="diagonals,filled", fillcolor=lightgrey];
+  dashedn [style="dashed,filled", fillcolor=white];
+  double  [shape=doublecircle, fillcolor=gold];
+
+  subgraph cluster_g {
+    style=filled; fillcolor="lightyellow:orange"; gradientangle=315;
+    label="gradient cluster";
+    linear; radial;
+  }
+
+  linear -> striped [color="red:blue", penwidth=2, label="parallel colours"];
+  radial -> wedged  [color="red;0.5:blue", penwidth=3, label="segmented"];
+  striped -> rounded [style=tapered, penwidth=7, arrowhead=none, color=purple];
+  wedged -> diag [style=dotted, penwidth=2];
+  diag -> dashedn [style=dashed, arrowhead=odiamond];
+  rounded -> double [style=bold, arrowhead=vee, arrowsize=1.5];
+}

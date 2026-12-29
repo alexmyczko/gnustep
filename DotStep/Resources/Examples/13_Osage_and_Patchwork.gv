@@ -1,0 +1,13 @@
+// osage packs clusters; try switching the layout engine to "patchwork"
+// for a treemap (node "area" attribute).
+graph G {
+  layout=osage; pack=8;
+  node [style=filled, shape=box, fontname="Helvetica"];
+  subgraph cluster_x { label="X"; fillcolor="#ffe0e0"; style=filled;
+    x1 [area=4, fillcolor="#ff9999"]; x2 [area=2, fillcolor="#ffbbbb"]; x3 [fillcolor="#ffdddd"]; }
+  subgraph cluster_y { label="Y"; fillcolor="#e0ffe0"; style=filled;
+    y1 [area=3, fillcolor="#99ff99"]; y2 [fillcolor="#bbffbb"]; }
+  subgraph cluster_z { label="Z"; fillcolor="#e0e0ff"; style=filled;
+    z1 [area=5, fillcolor="#9999ff"]; z2 [area=1, fillcolor="#bbbbff"];
+    z3 [fillcolor="#ddddff"]; z4 [fillcolor="#eeeeff"]; }
+}

@@ -1,0 +1,11 @@
+{
+  ApplicationName = "EthTool";
+  ApplicationDescription = "Graphical front-end for ethtool(8): query and control network driver and hardware settings.";
+  ApplicationRelease = "1.0";
+  FullVersionID = "1.0";
+  NSIcon = "EthTool.tiff";
+  NSPrincipalClass = "NSApplication";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  Copyright = "Copyright (C) 2026";
+  CopyrightDescription = "Released under the GNU GPL v2 or later";
+}

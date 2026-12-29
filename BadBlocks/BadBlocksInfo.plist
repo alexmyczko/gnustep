@@ -1,0 +1,7 @@
+{
+  ApplicationName = "BadBlocks";
+  ApplicationDescription = "A GNUstep front end for badblocks(8)";
+  ApplicationRelease = "1.0";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  NSIcon = "BadBlocks.tiff";
+}
