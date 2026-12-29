@@ -491,7 +491,8 @@ static PTToolPalette *sharedPalette2 = nil;
         {
           int ix = (x - ox) / cell, iy = (y - oy) / cell;
           int bg = ((x >> 3) + (y >> 3)) & 1 ? 236 : 255;
-          unsigned char *o = out + (y * W + x) * 3;
+          /* flipped view: GNUstep draws the bitmap rows bottom-up */
+          unsigned char *o = out + ((H - 1 - y) * W + x) * 3;
           PTPixel q = 0;
           if (x >= ox && y >= oy && ix < N && iy < N)
             q = p[iy * N + ix];

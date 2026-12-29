@@ -282,7 +282,9 @@ static BOOL isPaintTool(int t)
       int vy = y0 + j;
       int iy = MAX(0, MIN(ih - 1, (int)floor((vy + 0.5 - o.y) / zoom)));
       PTPixel *row = comp + iy * iw;
-      unsigned char *op = out + j * w * 3;
+      /* GNUstep draws NSBitmapImageRep rows bottom-up in a flipped view,
+       * so fill the buffer in reverse row order to keep row 0 at the top */
+      unsigned char *op = out + (h - 1 - j) * w * 3;
       for (i = 0; i < w; i++, op += 3)
         {
           PTPixel p = row[cols[i]];
