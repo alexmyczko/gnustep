@@ -6,7 +6,7 @@ ScanStep needs libtesseract-dev libsane-dev unpaper to build.
 # Plan
 - [ ] Needed: System.app (hostname), Processes.app, UserManager.app, Login.app
 - [ ] Display configuration (monitors, resolutions, contrast/brightness)
-- [ ] GNUstep named colors.
+- [x] GNUstep named colors.
 - [ ] Add GNUstep Services (Debian filters package)
 - [ ] Improve Terminal.app
 - [ ] Maps.app based on OpenStreetMaps
