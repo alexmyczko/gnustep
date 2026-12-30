@@ -20,5 +20,8 @@ ScanStep needs libtesseract-dev libsane-dev unpaper to build.
 - [ ] A Complete Suite of Productivity Applications for GNUstep. (Word/Pages, Excel/Numbers, PowerPoint/Keynote (see Concurrence 2))
 - [ ] Update GNUSTEP live CD (http://aiei.ch/gnustep/)
 
+# NeXT
+www.kevra.org/TheBestOfNext/ThirdPartyProducts/ThirdPartySoftware/ThirdPartySoftware.html
+
 # maybe do something with these
 cdo, avogadro-utils, glvis, gromacs, pymol, poretools, form, lie, ffmpeg, lame, proj-bin, gdal, gmsh, lilypond, musescore3
