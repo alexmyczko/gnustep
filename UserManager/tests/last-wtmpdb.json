@@ -1,0 +1,30 @@
+{
+   "entries": [
+     { "user": "root",
+       "tty": "pts/11",
+       "hostname": "",
+       "login": "2026-12-18T19:52:37+0100",
+       "logout": "2026-12-18T20:08:32+0100",
+       "length": "00:15"
+     },
+     { "user": "carol",
+       "tty": "tty2",
+       "hostname": "",
+       "login": "2026-12-14T11:24:00+0100",
+       "logout": "still logged in"
+     },
+     { "user": "reboot",
+       "tty": "system boot",
+       "hostname": "6.17.13+deb13-amd64",
+       "login": "2026-12-14T11:23:17+0100",
+       "logout": "still running"
+     },
+     { "user": "dave",
+       "tty": "pts/0",
+       "hostname": "192.0.2.7",
+       "login": "2026-12-12T09:00:00+0100",
+       "logout": "crash"
+     }
+   ],
+   "start": "Mon Dec 14 11:23:41 2026"
+}

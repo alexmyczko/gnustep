@@ -1,0 +1,10 @@
+{
+  ApplicationName = "DisplayConfig";
+  ApplicationDescription = "Monitor arrangement, resolution, brightness and colour (Wayland and X11)";
+  ApplicationRelease = "1.0";
+  FullVersionID = "1.0";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  Copyright = "Free software";
+  NSIcon = "DisplayConfig.tiff";
+  NSMainNibFile = "";
+}

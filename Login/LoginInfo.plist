@@ -1,0 +1,10 @@
+{
+  ApplicationName = "Login";
+  ApplicationDescription = "Graphical login for greetd (Wayland and X11 sessions)";
+  ApplicationRelease = "1.0";
+  NSExecutable = "Login";
+  CFBundleIdentifier = "org.gnustep.Login";
+  Copyright = "Copyright (C) 2026 Alex Myczko";
+  CopyrightDescription = "Released under the GPL-2.0-or-later";
+  NSPrincipalClass = "NSApplication";
+}

@@ -1,0 +1,36 @@
+gnustep-login for Debian
+========================
+
+Installing this package does NOT switch your display manager. To use
+Login.app:
+
+ 1. Point greetd at it. An example is in
+    /usr/share/gnustep-login/config.toml; the important lines in
+    /etc/greetd/config.toml are:
+
+        [default_session]
+        command = "gnustep-login-greeter"
+        user = "_greetd"
+
+ 2. Try it while your current display manager is still running. If
+    gdm/lightdm already owns VT 7, set vt = 8 in the greetd config, then
+    as root:
+
+        systemctl start greetd
+
+    and switch with Ctrl+Alt+F8 (stop it again with systemctl stop greetd).
+
+ 3. When it works, make it the display manager:
+
+        systemctl disable gdm        # or lightdm, sddm, ...
+        systemctl enable greetd
+
+    To go back: systemctl disable greetd && systemctl enable gdm
+
+Settings are in /etc/GNUstep/Login.plist. On shared machines consider
+RememberLastUser = NO.
+
+X11 sessions need xinit (startx). The login screen itself uses cage, or
+a private Xorg with command = "gnustep-login-greeter --xorg".
+
+ -- Alex Myczko <alex.myczko@external.roche.com>  Wed, 30 Dec 2026 15:00:00 +0100

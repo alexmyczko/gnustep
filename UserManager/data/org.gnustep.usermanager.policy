@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE policyconfig PUBLIC
+ "-//freedesktop//DTD PolicyKit Policy Configuration 1.0//EN"
+ "http://www.freedesktop.org/standards/PolicyKit/1/policyconfig.dtd">
+<!-- Install to /usr/share/polkit-1/actions/ and adjust the path below to
+     where UserManager.app is installed.  Only needed for pkexec mode. -->
+<policyconfig>
+  <vendor>GNUstep UserManager</vendor>
+  <action id="org.gnustep.usermanager.helper">
+    <description>Manage users, groups and login files</description>
+    <message>Authentication is required to change users, groups or system login files</message>
+    <icon_name>system-users</icon_name>
+    <defaults>
+      <allow_any>auth_admin</allow_any>
+      <allow_inactive>auth_admin</allow_inactive>
+      <allow_active>auth_admin_keep</allow_active>
+    </defaults>
+    <annotate key="org.freedesktop.policykit.exec.path">/usr/lib/GNUstep/Applications/UserManager.app/Resources/um-helper</annotate>
+  </action>
+</policyconfig>

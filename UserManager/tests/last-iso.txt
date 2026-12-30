@@ -1,0 +1,7 @@
+root     pts/11                        2026-12-18T19:52:37+0100  - 2026-12-18T20:08:32+0100   (00:15)
+carol    tty2                          2026-12-14T11:24:00+0100  - still logged in           
+Debian-gdm tty1                          2026-12-14T11:23:41+0100  - 2026-12-14T11:24:11+0100   (00:00)
+reboot   system boot  6.17.13+deb13-amd64 2026-12-14T11:23:17+0100  - still running             
+dave     pts/0        192.0.2.7        2026-12-12T09:00:00+0100  - crash                     
+
+wtmpdb begins Mon Dec 14 11:23:41 2026

@@ -1,0 +1,85 @@
+#!/bin/sh
+# gnustep-login-greeter - run Login.app as the greetd greeter.
+#
+# Put it in /etc/greetd/config.toml:
+#     [default_session]
+#     command = "gnustep-login-greeter"
+#     user = "_greetd"
+#
+#   gnustep-login-greeter           cage (Wayland kiosk compositor) + Xwayland
+#   gnustep-login-greeter --xorg    a private, cookie-protected Xorg server
+#   gnustep-login-greeter --run     Login.app on the current $DISPLAY
+#
+# Either way the session the user picks can be Wayland or X11; this only
+# decides what the login screen itself is drawn on.
+set -eu
+
+LOGIN_APP=${LOGIN_APP:-@LOGIN_APP@}
+self=$(readlink -f "$0")
+
+die() { echo "gnustep-login-greeter: $*" >&2; exit 1; }
+
+# A private GNUstep configuration: defaults live in the runtime dir, so
+# nothing from the greeter's home (themes, bundles, defaults) is used and
+# no ~/GNUstep/Defaults lock can stall the login screen.
+setup_gnustep() {
+    rt=${XDG_RUNTIME_DIR:-}
+    if [ -z "$rt" ] || [ ! -d "$rt" ] || [ ! -O "$rt" ]; then
+        rt=$(mktemp -d /tmp/gnustep-login.XXXXXX)
+    fi
+    dir="$rt/gnustep-login"
+    umask 077
+    mkdir -p "$dir/defaults" "$dir/GNUstep"
+    if [ -r /etc/GNUstep/GNUstep.conf ]; then
+        grep -v '^GNUSTEP_USER_' /etc/GNUstep/GNUstep.conf > "$dir/GNUstep.conf" || :
+    else
+        : > "$dir/GNUstep.conf"
+    fi
+    cat >> "$dir/GNUstep.conf" <<EOC
+GNUSTEP_USER_DIR=$dir/GNUstep
+GNUSTEP_USER_DEFAULTS_DIR=$dir/defaults
+GNUSTEP_USER_CONFIG_FILE=$dir/none
+EOC
+    export GNUSTEP_CONFIG_FILE="$dir/GNUstep.conf"
+}
+
+run_xorg() {
+    command -v xinit >/dev/null || die "--xorg needs xinit (apt install xinit)"
+    command -v xauth >/dev/null || die "--xorg needs xauth"
+    setup_gnustep
+    d=0
+    while [ -e "/tmp/.X$d-lock" ] || [ -S "/tmp/.X11-unix/X$d" ]; do d=$((d + 1)); done
+    auth="$dir/Xauthority"
+    : > "$auth"
+    xauth -q -f "$auth" add ":$d" . "$(mcookie)"
+    export XAUTHORITY="$auth"
+    exec xinit "$self" --run -- /usr/bin/X ":$d" "vt${XDG_VTNR:-7}" -keeptty \
+        -nolisten tcp -auth "$auth" -background none
+}
+
+case "${1:-}" in
+    --run)
+        [ -n "${DISPLAY:-}" ] || die "no DISPLAY"
+        [ -n "${GNUSTEP_CONFIG_FILE:-}" ] || setup_gnustep
+        exec "$LOGIN_APP"
+        ;;
+    --xorg)
+        run_xorg
+        ;;
+    ""|--cage)
+        if ! command -v cage >/dev/null; then
+            echo "gnustep-login-greeter: cage not found, using Xorg" >&2
+            run_xorg
+        fi
+        setup_gnustep
+        # -s: VT switching stays possible (a text console is always a way
+        #     out for the admin); -d: no client-side decorations
+        exec cage -s -d -- "$self" --run
+        ;;
+    -h|--help)
+        sed -n '2,15p' "$self" | sed 's/^# \{0,1\}//'
+        ;;
+    *)
+        die "unknown option $1 (try --help)"
+        ;;
+esac

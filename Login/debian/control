@@ -1,0 +1,30 @@
+Source: gnustep-login
+Section: gnustep
+Priority: optional
+Maintainer: Alex Myczko <alex.myczko@external.roche.com>
+Build-Depends: debhelper-compat (= 13),
+               gnustep-make,
+               libgnustep-gui-dev
+Standards-Version: 4.7.2
+Rules-Requires-Root: no
+
+Package: gnustep-login
+Architecture: any
+Depends: ${misc:Depends}, ${shlibs:Depends},
+         greetd,
+         cage | xinit
+Recommends: cage, xinit, xauth, x11-common
+Description: GNUstep graphical login for greetd (Wayland and X11 sessions)
+ Login.app is a NeXT-style login screen written with GNUstep. It works as
+ a greeter for greetd and starts any installed desktop session, Wayland
+ (sway, Hyprland, GNOME, ...) or X11 (Window Maker, GNOME on Xorg, ...).
+ .
+ Authentication and session setup are done by greetd through PAM, so
+ multi-step logins such as one-time codes work. Login.app runs as an
+ unprivileged user, is drawn in the cage kiosk compositor (or a private
+ Xorg), and blocks the usual kiosk escapes: no menus, Services or spell
+ server, no core dumps, and passwords are kept only in locked memory
+ that is wiped after use.
+ .
+ The package does not change the system display manager; see
+ /usr/share/doc/gnustep-login/README.Debian.

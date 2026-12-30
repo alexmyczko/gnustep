@@ -1,0 +1,68 @@
+.TH GNUSTEP-LOGIN-GREETER 8 "December 2026" "gnustep-login 1.0" "System Administration"
+.SH NAME
+gnustep-login-greeter \- GNUstep graphical login (Login.app) for greetd
+.SH SYNOPSIS
+.B gnustep-login-greeter
+.RB [ \-\-cage | \-\-xorg | \-\-run | \-\-help ]
+.SH DESCRIPTION
+.B gnustep-login-greeter
+starts
+.B Login.app
+as the greeter of
+.BR greetd (1).
+Login.app asks for a user name and password (and any further questions
+the PAM stack has, such as one-time codes), lets the user choose one of
+the installed Wayland or X11 desktop sessions, and asks greetd to start it.
+.PP
+Login.app runs as the unprivileged greeter user. It does not read the
+password database and does not start sessions itself; authentication and
+session setup are done by greetd through PAM and systemd-logind.
+.SH OPTIONS
+.TP
+.B \-\-cage
+(default) Draw the login screen in
+.BR cage (1),
+a Wayland kiosk compositor, through Xwayland. Falls back to
+.B \-\-xorg
+if cage is not installed.
+.TP
+.B \-\-xorg
+Draw the login screen on a private Xorg server protected by an MIT cookie.
+.TP
+.B \-\-run
+Run Login.app on the current
+.BR DISPLAY .
+.SH SETUP
+In
+.IR /etc/greetd/config.toml :
+.PP
+.nf
+    [default_session]
+    command = "gnustep-login-greeter"
+    user = "_greetd"
+.fi
+.PP
+then switch the display manager, for example:
+.PP
+.nf
+    systemctl disable gdm && systemctl enable greetd
+.fi
+.SH FILES
+.TP
+.I /etc/GNUstep/Login.plist
+Configuration (title, banner, remembered user, hidden sessions, power
+buttons).
+.TP
+.I /usr/share/wayland-sessions, /usr/share/xsessions
+Sessions offered.
+.TP
+.I /usr/libexec/gnustep-login/x11-session
+Starts an X11 session on the greeter's VT through
+.BR startx (1)
+and
+.BR Xsession (5).
+.SH SEE ALSO
+.BR greetd (1),
+.BR greetd-ipc (7),
+.BR cage (1),
+.BR startx (1)

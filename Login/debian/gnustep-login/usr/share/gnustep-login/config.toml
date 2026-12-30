@@ -1,0 +1,11 @@
+# /etc/greetd/config.toml for Login.app (gnustep-login)
+
+[terminal]
+# The VT to run the greeter on.
+vt = 7
+
+[default_session]
+# Login.app inside cage (Wayland kiosk) with Xwayland.
+# Use "gnustep-login-greeter --xorg" to draw it on a private Xorg instead.
+command = "gnustep-login-greeter"
+user = "_greetd"

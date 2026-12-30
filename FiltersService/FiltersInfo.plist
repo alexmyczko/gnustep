@@ -1,0 +1,227 @@
+NSServices = (
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "b1ff";
+    NSMenuItem = { default = "Filters/B1FF"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "nyc";
+    NSMenuItem = { default = "Filters/Brooklyn (NYC)"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "censor";
+    NSMenuItem = { default = "Filters/Censor"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "cockney";
+    NSMenuItem = { default = "Filters/Cockney"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "eleet";
+    NSMenuItem = { default = "Filters/Eleet"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "fudd";
+    NSMenuItem = { default = "Filters/Elmer Fudd"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "kraut";
+    NSMenuItem = { default = "Filters/German Accent (Kraut)"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "jethro";
+    NSMenuItem = { default = "Filters/Hillbilly (Jethro)"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "jibberish";
+    NSMenuItem = { default = "Filters/Jibberish (random mix)"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "jive";
+    NSMenuItem = { default = "Filters/Jive"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "ken";
+    NSMenuItem = { default = "Filters/Ken (rhyming slang)"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "kenny";
+    NSMenuItem = { default = "Filters/Kenny (encode/decode)"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "ky00te";
+    NSMenuItem = { default = "Filters/Ky00te"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "LOLCAT";
+    NSMenuItem = { default = "Filters/LOLcat"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "nethackify";
+    NSMenuItem = { default = "Filters/NetHackify"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "newspeak";
+    NSMenuItem = { default = "Filters/Newspeak"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "pirate";
+    NSMenuItem = { default = "Filters/Pirate"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "rasterman";
+    NSMenuItem = { default = "Filters/Rasterman"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "scottish";
+    NSMenuItem = { default = "Filters/Scottish"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "scramble";
+    NSMenuItem = { default = "Filters/Scramble"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "spammer";
+    NSMenuItem = { default = "Filters/Spammer"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "studly";
+    NSMenuItem = { default = "Filters/StudlyCaps"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "chef";
+    NSMenuItem = { default = "Filters/Swedish Chef"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "uniencode";
+    NSMenuItem = { default = "Filters/Unicode Lookalikes"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  },
+  {
+    NSPortName = Filters;
+    NSMessage = filterText;
+    NSUserData = "upside-down";
+    NSMenuItem = { default = "Filters/Upside Down"; };
+    NSSendTypes = (NSStringPboardType);
+    NSReturnTypes = (NSStringPboardType);
+    NSTimeout = 30000;
+  }
+);

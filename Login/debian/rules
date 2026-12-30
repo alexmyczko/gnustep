@@ -1,0 +1,20 @@
+#!/usr/bin/make -f
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+MAKEVARS = GNUSTEP_INSTALLATION_DOMAIN=SYSTEM PREFIX=/usr messages=yes
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	dh_auto_build -- $(MAKEVARS)
+
+override_dh_auto_install:
+	dh_auto_install -- $(MAKEVARS)
+	# no generic "Login" command in PATH: greetd runs gnustep-login-greeter
+	rm -f debian/gnustep-login/usr/bin/Login
+	rm -f debian/gnustep-login/usr/lib/*/GNUstep/Applications/Login.app/stamp.make
+	chmod 644 debian/gnustep-login/usr/lib/*/GNUstep/Applications/Login.app/Resources/Login.desktop
+
+# the self-test needs an X server; run "make check" by hand
+override_dh_auto_test:

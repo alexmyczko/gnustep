@@ -1,0 +1,5 @@
+#!/bin/sh
+# Client side of x11-session: hand the session command to Xsession.
+s=${GNUSTEP_LOGIN_X11_SESSION:-default}
+unset GNUSTEP_LOGIN_X11_SESSION
+exec /etc/X11/Xsession "$s"

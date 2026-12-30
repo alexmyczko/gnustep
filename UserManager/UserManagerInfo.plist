@@ -1,0 +1,10 @@
+{
+  ApplicationName = "UserManager";
+  ApplicationDescription = "Users, groups, passwords and login-related files";
+  ApplicationRelease = "1.0";
+  FullVersionID = "1.0";
+  Authors = ("Alex Myczko <tar@debian.org>");
+  Copyright = "Free software";
+  NSIcon = "UserManager.tiff";
+  NSMainNibFile = "";
+}

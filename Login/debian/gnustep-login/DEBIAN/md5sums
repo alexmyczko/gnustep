@@ -1,0 +1,12 @@
+c6434e9a5842bbd95b62ad6183718678  usr/bin/gnustep-login-greeter
+8dc2787fb85b4af7c2d420e256af997e  usr/lib/x86_64-linux-gnu/GNUstep/Applications/Login.app/Login
+b45396b6bd139850dbeb01f7e5a92b0a  usr/lib/x86_64-linux-gnu/GNUstep/Applications/Login.app/Resources/Info-gnustep.plist
+b0ffbb98f29766c2bf55b63d6f91f43a  usr/lib/x86_64-linux-gnu/GNUstep/Applications/Login.app/Resources/Login.desktop
+faef8712c83cdc6da92590cf28c8fde6  usr/libexec/gnustep-login/x11-client
+43ebc10cc40634dc1a7ce31aa462c5d3  usr/libexec/gnustep-login/x11-session
+4f19721ca279cbfab9b20067d0d06d58  usr/share/doc/gnustep-login/README.Debian
+24a2cbee674e85788ff89555723bdde1  usr/share/doc/gnustep-login/README.md.gz
+74931c0a07947794cc20b06f1317365e  usr/share/doc/gnustep-login/changelog.gz
+746cfc2f1399adf114023102e244c9ad  usr/share/doc/gnustep-login/copyright
+016db7b9fedc523364b6ab64f1b6a350  usr/share/gnustep-login/config.toml
+7a990cefeec3293ef2ac4e60c7ce110a  usr/share/man/man8/gnustep-login-greeter.8.gz

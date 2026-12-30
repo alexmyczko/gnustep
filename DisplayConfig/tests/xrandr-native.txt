@@ -1,0 +1,45 @@
+Screen 0: minimum 8 x 8, current 4480 x 1440, maximum 32767 x 32767
+eDP-1 connected 1920x1200+0+240 (0x47) normal (normal left inverted right x axis y axis) 340mm x 220mm
+	Identifier: 0x42
+	Gamma:      1.0:1.0:1.0
+	Brightness: 1.0
+	CRTC:       0
+  1920x1200 (0x47) 154.000MHz +HSync -VSync *current +preferred
+        h: width  1920 start 1968 end 2000 total 2080 skew    0 clock  74.04KHz
+        v: height 1200 start 1203 end 1209 total 1235           clock  59.95Hz
+  1920x1200 (0x48) 100.000MHz +HSync -VSync
+        h: width  1920 start 1968 end 2000 total 2080 skew    0 clock  48.00KHz
+        v: height 1200 start 1203 end 1209 total 1235           clock  40.00Hz
+  1280x800 (0x49) 83.500MHz -HSync +VSync
+        h: width  1280 start 1352 end 1480 total 1680 skew    0 clock  49.70KHz
+        v: height  800 start  803 end  809 total  831           clock  59.81Hz
+HDMI-1 connected primary 2560x1440+1920+0 (0x4a) left X axis (normal left inverted right x axis y axis) 600mm x 340mm
+	Identifier: 0x43
+	Gamma:      1.0:0.9:0.8
+	Brightness: 0.80
+	EDID: 
+		00ffffffffffff001e6d000000000000
+		00000000000000000000000000000000
+		00000000000000000000000000000000
+		00000000000000000000000000000000
+		0000000000000000000000fc004c4720
+		554c54524146494e450a000000000000
+		00000000000000000000000000000000
+		00000000000000000000000000000000
+	CRTC:       1
+  2560x1440 (0x4a) 241.500MHz +HSync -VSync *current +preferred
+        h: width  2560 start 2608 end 2640 total 2720 skew    0 clock  88.79KHz
+        v: height 1440 start 1443 end 1448 total 1481           clock  59.95Hz
+  1920x1080 (0x4b) 148.500MHz +HSync +VSync
+        h: width  1920 start 2008 end 2052 total 2200 skew    0 clock  67.50KHz
+        v: height 1080 start 1084 end 1089 total 1125           clock  60.00Hz
+  1920x1080 (0x4c) 148.352MHz +HSync +VSync
+        h: width  1920 start 2008 end 2052 total 2200 skew    0 clock  67.43KHz
+        v: height 1080 start 1084 end 1089 total 1125           clock  59.94Hz
+DP-1 disconnected (normal left inverted right x axis y axis)
+	Identifier: 0x44
+DP-2 connected (normal left inverted right x axis y axis) 520mm x 290mm
+	Identifier: 0x45
+  1920x1080 (0x4d) 148.500MHz +HSync +VSync +preferred
+        h: width  1920 start 2008 end 2052 total 2200 skew    0 clock  67.50KHz
+        v: height 1080 start 1084 end 1089 total 1125           clock  60.00Hz

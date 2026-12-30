@@ -1,0 +1,38 @@
+/* /etc/GNUstep/Login.plist - configuration of Login.app (gnustep-login).
+   Every key is optional; the values shown are the defaults. */
+{
+  /* Title above the panel; empty means the host name. */
+  Title = "";
+
+  /* A line under the title, e.g. "Authorized use only". */
+  Banner = "";
+
+  /* Panel background, "red green blue" from 0 to 1. */
+  BackgroundColor = "0.32 0.33 0.36";
+
+  /* Pre-fill the last user name and remember each user's session.
+     Set to NO on shared machines to keep user names private. */
+  RememberLastUser = YES;
+
+  /* Where that is stored (in the greeter user's home). */
+  StateFile = "~/.gnustep-login.plist";
+
+  /* Session to select when nothing is remembered, e.g. "x11/wmaker"
+     or "wayland/sway" (the .desktop file name without extension). */
+  DefaultSession = "";
+
+  /* Sessions not to offer, same naming as DefaultSession. */
+  HiddenSessions = ();
+
+  WaylandSessionDirs = ("/usr/local/share/wayland-sessions", "/usr/share/wayland-sessions");
+  X11SessionDirs = ("/usr/local/share/xsessions", "/usr/share/xsessions");
+
+  /* How X11 sessions are started (gets the Exec= line as its argument). */
+  X11Wrapper = "/usr/libexec/gnustep-login/x11-session";
+
+  /* Show Restart / Power Off. They go through logind, which allows them
+     only while no other user is logged in. */
+  AllowPowerActions = YES;
+  PowerOffCommand = ("/usr/bin/systemctl", "poweroff");
+  RestartCommand = ("/usr/bin/systemctl", "reboot");
+}

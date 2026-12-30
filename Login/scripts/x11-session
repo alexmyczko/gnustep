@@ -1,0 +1,21 @@
+#!/bin/sh
+# x11-session - start an X11 desktop session for Login.app.
+#
+# greetd runs this as the user who just logged in, on the greeter's VT:
+#     x11-session "<Exec= line of the chosen /usr/share/xsessions file>"
+# It starts an X server on this VT through startx (which sets up the
+# MIT cookie) and runs the session through the Debian Xsession scripts.
+set -eu
+[ $# -eq 1 ] || { echo "usage: x11-session EXEC-LINE" >&2; exit 2; }
+command -v startx >/dev/null || {
+    echo "x11-session: startx not found (apt install xinit)" >&2; exit 1; }
+
+# startx would split the command into words; Xsession wants it as one
+# argument, so it travels in the environment instead.
+export GNUSTEP_LOGIN_X11_SESSION="$1"
+export XDG_SESSION_TYPE=x11
+
+if [ -n "${XDG_VTNR:-}" ]; then
+    exec startx /usr/libexec/gnustep-login/x11-client -- "vt$XDG_VTNR" -keeptty
+fi
+exec startx /usr/libexec/gnustep-login/x11-client
