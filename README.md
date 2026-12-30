@@ -15,6 +15,7 @@ Maps
 - [x] GNUstep named colors.
 - [ ] Add GNUstep Services (Debian filters package)
 - [ ] Improve Terminal.app
+- [ ] libgnustep-wayland needs fixes
 - [x] Maps.app based on OpenStreetMaps
 - [x] Move FNT.app into fnt
 - [ ] ModPlugPlay.app: youtube-dl, randomchipsong, dab/radio using rtlsdr, dettato mode
