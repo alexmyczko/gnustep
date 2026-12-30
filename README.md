@@ -3,6 +3,9 @@ GNUstep Applications
 
 ScanStep needs libtesseract-dev libsane-dev unpaper to build.
 
+DisplayConfig
+![displayconfig](DisplayConfig.app.webp?raw=true "DisplayConfig")
+
 Processes
 ![processes](Processes.app.webp?raw=true "Processes")
 
