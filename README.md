@@ -1,6 +1,14 @@
 # GNUstep
 GNUstep Applications
 
+A word on statistics (aka LLM). You can think this is slop, but that is too simply put. Look, let me explain to you:
+Unfortunately you missed the point.
+It is about GUI portability beyond Linux.
+About a well designed API called openstep spec: foundationkit and appkit. It could pretty well be older than you.
+And finally getting webkit without the gtk slop for a browser that does not neet 6 hours to build on some old computer (and not be gigabytes unpacked source code and thousands files, looking at you, gecko and chromium)
+Besides it is themable not only for the look but also for the freel (can feel expensive or elegant, top bar menu or per window menu)
+Yes I am playing around getting dpkg and apt to run on Plan9 and ReactOS...
+
 ScanStep needs libtesseract-dev libsane-dev unpaper to build.
 
 DisplayConfig
