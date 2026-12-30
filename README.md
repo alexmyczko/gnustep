@@ -14,9 +14,9 @@ Maps
 
 # Plan
 - [x] Needed: System.app (hostname), Processes.app, UserManager.app, Login.app
-- [ ] Display configuration (monitors, resolutions, contrast/brightness)
+- [x] Display configuration (monitors, resolutions, contrast/brightness)
 - [x] GNUstep named colors.
-- [ ] Add GNUstep Services (Debian filters package)
+- [x] Add GNUstep Services (Debian filters package)
 - [ ] Improve Terminal.app
 - [ ] libgnustep-wayland needs fixes
 - [x] Maps.app based on OpenStreetMaps
