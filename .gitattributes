@@ -1,0 +1,27 @@
+.gitattributes  export-ignore
+*.webp   export-ignore
+*.png  export-ignore
+
+BadBlocks/**      export-ignore
+BunchLetters/**   export-ignore
+DiskCommander/**  export-ignore
+DotStep/**        export-ignore
+EthTool/**        export-ignore
+FileSystemTools/**  export-ignore
+GMTMap/**          export-ignore
+GnuPlotter/**      export-ignore
+Login/**          export-ignore
+OSInstaller/**    export-ignore
+OpenBabel/**      export-ignore
+Painter/**        export-ignore
+Resound/**        export-ignore
+UserManager/**    export-ignore
+W3Browser/**      export-ignore
+
+#DisplayConfig
+#FiltersService
+#Maps
+#MemTester
+#Processes
+#ScanStep
+#Steptone
