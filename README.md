@@ -12,6 +12,7 @@ Yes I am playing around getting dpkg and apt to run on Plan9 and ReactOS...
 ScanStep needs libtesseract-dev libsane-dev unpaper to build.
 
 ModPlugPlay, https://github.com/alexmyczko/ModPlugPlay.app
+![modplugplay](ModPlugPlay.app.png?raw=true "ModPlugPlay")
 
 FNT, https://github.com/alexmyczko/fnt
 
@@ -23,6 +24,9 @@ Processes
 
 Maps
 ![maps](Maps.app.webp?raw=true "Maps")
+
+MemTester
+![memtester](MemTester.app.webp?raw=true "MemTester")
 
 # Plan
 - [x] Needed: System.app (hostname), Processes.app, UserManager.app, Login.app
