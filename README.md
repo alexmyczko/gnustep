@@ -44,7 +44,7 @@ MemTester
 - [ ]    Fonts: setup the entry with `defaults`
 - [ ]    Date & Time: read what is the default of Debian
 - [ ] A Complete Suite of Productivity Applications for GNUstep. (Word/Pages, Excel/Numbers, PowerPoint/Keynote (see Concurrence 2))
-- [ ] Update GNUSTEP live CD (http://aiei.ch/gnustep/)
+- [ ] Update GNUSTEP live CD (http://aiei.ch/gnustep/), see https://github.com/alexmyczko/livecd.gnustep.org
 
 # NeXT
 www.kevra.org/TheBestOfNext/ThirdPartyProducts/ThirdPartySoftware/ThirdPartySoftware.html
