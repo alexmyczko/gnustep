@@ -45,6 +45,8 @@ MemTester
 - [ ]    Fonts: setup the entry with `defaults`
 - [ ]    Date & Time: read what is the default of Debian
 - [ ] A Complete Suite of Productivity Applications for GNUstep. (Word/Pages, Excel/Numbers, PowerPoint/Keynote (see Concurrence 2))
+- [ ] PeriodicTable with all the details.
+- [ ] GNUstep-workbench an office suite that is ahead of Microsoft Office, LibreOffice/OpenOffice, equal to Pages/Numbers/Keynote, let's call it Write, Formula, Present.
 - [ ] Update GNUSTEP live CD (http://aiei.ch/gnustep/), see https://github.com/alexmyczko/livecd.gnustep.org
 
 # NeXT
