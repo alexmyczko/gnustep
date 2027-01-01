@@ -1,5 +1,5 @@
 # GNUstep
-GNUstep Applications
+GNUstep Essential Applications
 
 A word on statistics (aka LLM). You can think this is slop, but that is too simply put. Look, let me explain to you:
 Unfortunately you missed the point. 
